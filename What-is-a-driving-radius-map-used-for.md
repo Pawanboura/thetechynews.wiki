@@ -1,0 +1,7 @@
+What is a driving radius map used for?
+[Driving radius map](https://thetechyinfo.com/how-to-create-a-radius-with-google-maps/) help groups and businesses make knowledgeable selections, save time, and bring forward visualization from facts. For most, this map gives time-saving belongings and efficiency to businesses wanting a competitive benefit.
+The difference between a standard Radius versus a Distance Radius:
+The standard radius map uses a central location and allows the user to determine an outside boundary from that region. The border is a distance away and indicates the consequences as a circle, regardless of the outdoor effect. A driving radius map will use a physical boundary like time or using distance as the outer boundary on a map. The radius indicates a polygon, precise to all door records.
+Radius maps combine GIS software with real-time specifics to bring intuitive information about specific distances among points. The information often correlates between a vital factor and any outside parameter. To make it clear, multiple factors affect these results, which include speed limits, physical distance, local traffic, and production. Depending on the outcomes, a driving radius shows as a circle for distance or as a polygon for duration or time maps.
+ What are you able to Do with a driving Radius Map?
+If you've ever struggled while  preparing a local advertising and marketing strategy or optimizing logistics for your enterprise, growing a driving radius map is the answer. These are the things that this map does:
